@@ -1,0 +1,4 @@
+UID          PID    PPID  C STIME TTY          TIME CMD
+u1          9246    5323 99 15:18 pts/2    02:11:55 cat /dev/zero
+    PID  NI CMD
+   9246  12 cat /dev/zero
